@@ -69,7 +69,19 @@
   },
   "overrides": {
     "node-notifier": "^10.0.0",
-    "cheerio": "0.22.0"
+    "cheerio": "0.22.0",
+    "cross-spawn": "^7.1.1",
+    "fast-uri": "^3.1.9",
+    "terser": "^5.51.3",
+    "uuid": "^11.1.1",
+    "serialize-javascript": "^7.0.5",
+    "@typescript-eslint/typescript-estree": {
+      "minimatch": "^11.0.8"
+    },
+    "mocha": {
+      "glob": "^14.0.6",
+      "minimatch": "^11.0.8"
+    }
   },
   "jest": {
     "transform": {
