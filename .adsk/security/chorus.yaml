@@ -1,0 +1,6 @@
+# Chorus Excludes
+# package-lock.json resolves packages from the public npm registry so that
+# builds work outside the VPN, which the package-lockfile-public-registry
+# rule flags.
+excludes:
+ - package-lock.json
